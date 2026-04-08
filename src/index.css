@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-gold-50: #fdfbf7;
+  --color-gold-100: #f9f4e8;
+  --color-gold-200: #f1e5c9;
+  --color-gold-300: #e5d0a1;
+  --color-gold-400: #d4b473;
+  --color-gold-500: #c19a52;
+  --color-gold-600: #a67f41;
+  --color-gold-700: #8a6836;
+  --color-gold-800: #71542f;
+  --color-gold-900: #5d462a;
+  --color-gold-950: #352616;
+}
+
+@layer base {
+  body {
+    @apply bg-neutral-950 text-neutral-100 font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .glass {
+    @apply bg-white/5 backdrop-blur-md border border-white/10;
+  }
+  
+  .gold-gradient {
+    background: linear-gradient(135deg, #d4b473 0%, #a67f41 100%);
+  }
+  
+  .gold-text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #f1e5c9 0%, #d4b473 50%, #a67f41 100%);
+  }
+}
